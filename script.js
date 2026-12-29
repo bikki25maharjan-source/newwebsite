@@ -11,28 +11,29 @@ const FLAGS = {
 };
 
 const TOURNAMENTS = [
-  { year: 1930, winner: "Uruguay", host: "Uruguay", runnerUp: "Argentina", score: "4–2", captain: "José Nasazzi", manager: "Alberto Suppici", players: ["José Nasazzi", "José Andrade", "Pedro Cea", "Héctor Castro", "Héctor Scarone", "Enrique Ballestrero", "Pablo Dorado"] },
-  { year: 1934, winner: "Italy", host: "Italy", runnerUp: "Czechoslovakia", score: "2–1 (a.e.t.)", captain: "Gianpiero Combi", manager: "Vittorio Pozzo", players: ["Gianpiero Combi", "Giuseppe Meazza", "Angelo Schiavio", "Raimundo Orsi", "Luis Monti", "Giovanni Ferrari", "Eraldo Monzeglio"] },
-  { year: 1938, winner: "Italy", host: "France", runnerUp: "Hungary", score: "4–2", captain: "Giuseppe Meazza", manager: "Vittorio Pozzo", players: ["Giuseppe Meazza", "Silvio Piola", "Gino Colaussi", "Aldo Olivieri", "Alfredo Foni", "Pietro Rava", "Giovanni Ferrari"] },
-  { year: 1950, winner: "Uruguay", host: "Brazil", runnerUp: "Brazil", score: "2–1 (Final Round)", captain: "Obdulio Varela", manager: "Juan López", players: ["Obdulio Varela", "Juan Schiaffino", "Alcides Ghiggia", "Roque Máspoli", "Schubert Gambetta", "Óscar Míguez", "Julio Pérez"] },
-  { year: 1954, winner: "West Germany", host: "Switzerland", runnerUp: "Hungary", score: "3–2", captain: "Fritz Walter", manager: "Sepp Herberger", players: ["Fritz Walter", "Helmut Rahn", "Max Morlock", "Toni Turek", "Hans Schäfer", "Ottmar Walter", "Horst Eckel"] },
-  { year: 1958, winner: "Brazil", host: "Sweden", runnerUp: "Sweden", score: "5–2", captain: "Hilderaldo Bellini", manager: "Vicente Feola", players: ["Pelé", "Garrincha", "Didi", "Vavá", "Nílton Santos", "Djalma Santos", "Mário Zagallo", "Gilmar"] },
-  { year: 1962, winner: "Brazil", host: "Chile", runnerUp: "Czechoslovakia", score: "3–1", captain: "Mauro Ramos", manager: "Aymoré Moreira", players: ["Garrincha", "Pelé", "Vavá", "Amarildo", "Didi", "Mário Zagallo", "Djalma Santos", "Nílton Santos"] },
-  { year: 1966, winner: "England", host: "England", runnerUp: "West Germany", score: "4–2 (a.e.t.)", captain: "Bobby Moore", manager: "Alf Ramsey", players: ["Bobby Moore", "Bobby Charlton", "Geoff Hurst", "Gordon Banks", "Alan Ball", "Martin Peters", "Nobby Stiles", "Jack Charlton"] },
-  { year: 1970, winner: "Brazil", host: "Mexico", runnerUp: "Italy", score: "4–1", captain: "Carlos Alberto", manager: "Mário Zagallo", players: ["Pelé", "Jairzinho", "Rivellino", "Tostão", "Gérson", "Carlos Alberto", "Clodoaldo", "Félix"] },
-  { year: 1974, winner: "West Germany", host: "West Germany", runnerUp: "Netherlands", score: "2–1", captain: "Franz Beckenbauer", manager: "Helmut Schön", players: ["Franz Beckenbauer", "Gerd Müller", "Sepp Maier", "Paul Breitner", "Berti Vogts", "Wolfgang Overath", "Uli Hoeneß"] },
-  { year: 1978, winner: "Argentina", host: "Argentina", runnerUp: "Netherlands", score: "3–1 (a.e.t.)", captain: "Daniel Passarella", manager: "César Luis Menotti", players: ["Mario Kempes", "Daniel Passarella", "Ubaldo Fillol", "Osvaldo Ardiles", "Leopoldo Luque", "Daniel Bertoni", "Alberto Tarantini"] },
-  { year: 1982, winner: "Italy", host: "Spain", runnerUp: "West Germany", score: "3–1", captain: "Dino Zoff", manager: "Enzo Bearzot", players: ["Paolo Rossi", "Dino Zoff", "Marco Tardelli", "Gaetano Scirea", "Bruno Conti", "Antonio Cabrini", "Claudio Gentile"] },
-  { year: 1986, winner: "Argentina", host: "Mexico", runnerUp: "West Germany", score: "3–2", captain: "Diego Maradona", manager: "Carlos Bilardo", players: ["Diego Maradona", "Jorge Valdano", "Jorge Burruchaga", "Nery Pumpido", "Oscar Ruggeri", "José Luis Brown", "Sergio Batista"] },
-  { year: 1990, winner: "West Germany", host: "Italy", runnerUp: "Argentina", score: "1–0", captain: "Lothar Matthäus", manager: "Franz Beckenbauer", players: ["Lothar Matthäus", "Andreas Brehme", "Jürgen Klinsmann", "Rudi Völler", "Bodo Illgner", "Jürgen Kohler", "Pierre Littbarski"] },
-  { year: 1994, winner: "Brazil", host: "United States", runnerUp: "Italy", score: "0–0 (3–2 pen)", captain: "Dunga", manager: "Carlos Alberto Parreira", players: ["Romário", "Bebeto", "Dunga", "Cláudio Taffarel", "Cafu", "Aldair", "Jorginho", "Branco"] },
-  { year: 1998, winner: "France", host: "France", runnerUp: "Brazil", score: "3–0", captain: "Didier Deschamps", manager: "Aimé Jacquet", players: ["Zinedine Zidane", "Didier Deschamps", "Fabien Barthez", "Lilian Thuram", "Marcel Desailly", "Laurent Blanc", "Thierry Henry", "Emmanuel Petit"] },
-  { year: 2002, winner: "Brazil", host: "South Korea / Japan", runnerUp: "Germany", score: "2–0", captain: "Cafu", manager: "Luiz Felipe Scolari", players: ["Ronaldo", "Rivaldo", "Ronaldinho", "Cafu", "Roberto Carlos", "Marcos", "Lúcio", "Gilberto Silva"] },
-  { year: 2006, winner: "Italy", host: "Germany", runnerUp: "France", score: "1–1 (5–3 pen)", captain: "Fabio Cannavaro", manager: "Marcello Lippi", players: ["Fabio Cannavaro", "Gianluigi Buffon", "Andrea Pirlo", "Marco Materazzi", "Alessandro Del Piero", "Francesco Totti", "Gennaro Gattuso", "Fabio Grosso"] },
-  { year: 2010, winner: "Spain", host: "South Africa", runnerUp: "Netherlands", score: "1–0 (a.e.t.)", captain: "Iker Casillas", manager: "Vicente del Bosque", players: ["Andrés Iniesta", "Xavi Hernández", "Iker Casillas", "David Villa", "Carles Puyol", "Sergio Ramos", "Gerard Piqué", "Sergio Busquets"] },
-  { year: 2014, winner: "Germany", host: "Brazil", runnerUp: "Argentina", score: "1–0 (a.e.t.)", captain: "Philipp Lahm", manager: "Joachim Löw", players: ["Manuel Neuer", "Philipp Lahm", "Thomas Müller", "Toni Kroos", "Mario Götze", "Miroslav Klose", "Bastian Schweinsteiger", "Mats Hummels"] },
-  { year: 2018, winner: "France", host: "Russia", runnerUp: "Croatia", score: "4–2", captain: "Hugo Lloris", manager: "Didier Deschamps", players: ["Kylian Mbappé", "Antoine Griezmann", "N'Golo Kanté", "Paul Pogba", "Hugo Lloris", "Raphaël Varane", "Olivier Giroud", "Benjamin Pavard"] },
-  { year: 2022, winner: "Argentina", host: "Qatar", runnerUp: "France", score: "3–3 (4–2 pen)", captain: "Lionel Messi", manager: "Lionel Scaloni", players: ["Lionel Messi", "Emiliano Martínez", "Julián Álvarez", "Ángel Di María", "Enzo Fernández", "Alexis Mac Allister", "Rodrigo De Paul", "Nicolás Otamendi"] }
+  { year: 1930, winner: "Uruguay", host: "Uruguay", runnerUp: "Argentina", score: "4–2", topScorer: "Guillermo Stábile (8)", captain: "José Nasazzi", manager: "Alberto Suppici", players: ["José Nasazzi", "José Andrade", "Pedro Cea", "Héctor Castro", "Héctor Scarone", "Enrique Ballestrero", "Pablo Dorado"] },
+  { year: 1934, winner: "Italy", host: "Italy", runnerUp: "Czechoslovakia", score: "2–1 (a.e.t.)", topScorer: "Oldřich Nejedlý (5)", captain: "Gianpiero Combi", manager: "Vittorio Pozzo", players: ["Gianpiero Combi", "Giuseppe Meazza", "Angelo Schiavio", "Raimundo Orsi", "Luis Monti", "Giovanni Ferrari", "Eraldo Monzeglio"] },
+  { year: 1938, winner: "Italy", host: "France", runnerUp: "Hungary", score: "4–2", topScorer: "Leônidas (7)", captain: "Giuseppe Meazza", manager: "Vittorio Pozzo", players: ["Giuseppe Meazza", "Silvio Piola", "Gino Colaussi", "Aldo Olivieri", "Alfredo Foni", "Pietro Rava", "Giovanni Ferrari"] },
+  { year: 1950, winner: "Uruguay", host: "Brazil", runnerUp: "Brazil", score: "2–1 (Final Round)", topScorer: "Ademir (9)", captain: "Obdulio Varela", manager: "Juan López", players: ["Obdulio Varela", "Juan Schiaffino", "Alcides Ghiggia", "Roque Máspoli", "Schubert Gambetta", "Óscar Míguez", "Julio Pérez"] },
+  { year: 1954, winner: "West Germany", host: "Switzerland", runnerUp: "Hungary", score: "3–2", topScorer: "Sándor Kocsis (11)", captain: "Fritz Walter", manager: "Sepp Herberger", players: ["Fritz Walter", "Helmut Rahn", "Max Morlock", "Toni Turek", "Hans Schäfer", "Ottmar Walter", "Horst Eckel"] },
+  { year: 1958, winner: "Brazil", host: "Sweden", runnerUp: "Sweden", score: "5–2", topScorer: "Just Fontaine (13)", captain: "Hilderaldo Bellini", manager: "Vicente Feola", players: ["Pelé", "Garrincha", "Didi", "Vavá", "Nílton Santos", "Djalma Santos", "Mário Zagallo", "Gilmar"] },
+  { year: 1962, winner: "Brazil", host: "Chile", runnerUp: "Czechoslovakia", score: "3–1", topScorer: "Garrincha, Vavá, Sánchez, Albert, Ivanov, Jerković (4)", captain: "Mauro Ramos", manager: "Aymoré Moreira", players: ["Garrincha", "Pelé", "Vavá", "Amarildo", "Didi", "Mário Zagallo", "Djalma Santos", "Nílton Santos"] },
+  { year: 1966, winner: "England", host: "England", runnerUp: "West Germany", score: "4–2 (a.e.t.)", topScorer: "Eusébio (9)", captain: "Bobby Moore", manager: "Alf Ramsey", players: ["Bobby Moore", "Bobby Charlton", "Geoff Hurst", "Gordon Banks", "Alan Ball", "Martin Peters", "Nobby Stiles", "Jack Charlton"] },
+  { year: 1970, winner: "Brazil", host: "Mexico", runnerUp: "Italy", score: "4–1", topScorer: "Gerd Müller (10)", captain: "Carlos Alberto", manager: "Mário Zagallo", players: ["Pelé", "Jairzinho", "Rivellino", "Tostão", "Gérson", "Carlos Alberto", "Clodoaldo", "Félix"] },
+  { year: 1974, winner: "West Germany", host: "West Germany", runnerUp: "Netherlands", score: "2–1", topScorer: "Grzegorz Lato (7)", captain: "Franz Beckenbauer", manager: "Helmut Schön", players: ["Franz Beckenbauer", "Gerd Müller", "Sepp Maier", "Paul Breitner", "Berti Vogts", "Wolfgang Overath", "Uli Hoeneß"] },
+  { year: 1978, winner: "Argentina", host: "Argentina", runnerUp: "Netherlands", score: "3–1 (a.e.t.)", topScorer: "Mario Kempes (6)", captain: "Daniel Passarella", manager: "César Luis Menotti", players: ["Mario Kempes", "Daniel Passarella", "Ubaldo Fillol", "Osvaldo Ardiles", "Leopoldo Luque", "Daniel Bertoni", "Alberto Tarantini"] },
+  { year: 1982, winner: "Italy", host: "Spain", runnerUp: "West Germany", score: "3–1", topScorer: "Paolo Rossi (6)", captain: "Dino Zoff", manager: "Enzo Bearzot", players: ["Paolo Rossi", "Dino Zoff", "Marco Tardelli", "Gaetano Scirea", "Bruno Conti", "Antonio Cabrini", "Claudio Gentile"] },
+  { year: 1986, winner: "Argentina", host: "Mexico", runnerUp: "West Germany", score: "3–2", topScorer: "Gary Lineker (6)", captain: "Diego Maradona", manager: "Carlos Bilardo", players: ["Diego Maradona", "Jorge Valdano", "Jorge Burruchaga", "Nery Pumpido", "Oscar Ruggeri", "José Luis Brown", "Sergio Batista"] },
+  { year: 1990, winner: "West Germany", host: "Italy", runnerUp: "Argentina", score: "1–0", topScorer: "Salvatore Schillaci (6)", captain: "Lothar Matthäus", manager: "Franz Beckenbauer", players: ["Lothar Matthäus", "Andreas Brehme", "Jürgen Klinsmann", "Rudi Völler", "Bodo Illgner", "Jürgen Kohler", "Pierre Littbarski"] },
+  { year: 1994, winner: "Brazil", host: "United States", runnerUp: "Italy", score: "0–0 (3–2 pen)", topScorer: "Hristo Stoichkov & Oleg Salenko (6)", captain: "Dunga", manager: "Carlos Alberto Parreira", players: ["Romário", "Bebeto", "Dunga", "Cláudio Taffarel", "Cafu", "Aldair", "Jorginho", "Branco"] },
+  { year: 1998, winner: "France", host: "France", runnerUp: "Brazil", score: "3–0", topScorer: "Davor Šuker (6)", captain: "Didier Deschamps", manager: "Aimé Jacquet", players: ["Zinedine Zidane", "Didier Deschamps", "Fabien Barthez", "Lilian Thuram", "Marcel Desailly", "Laurent Blanc", "Thierry Henry", "Emmanuel Petit"] },
+  { year: 2002, winner: "Brazil", host: "South Korea / Japan", runnerUp: "Germany", score: "2–0", topScorer: "Ronaldo (8)", captain: "Cafu", manager: "Luiz Felipe Scolari", players: ["Ronaldo", "Rivaldo", "Ronaldinho", "Cafu", "Roberto Carlos", "Marcos", "Lúcio", "Gilberto Silva"] },
+  { year: 2006, winner: "Italy", host: "Germany", runnerUp: "France", score: "1–1 (5–3 pen)", topScorer: "Miroslav Klose (5)", captain: "Fabio Cannavaro", manager: "Marcello Lippi", players: ["Fabio Cannavaro", "Gianluigi Buffon", "Andrea Pirlo", "Marco Materazzi", "Alessandro Del Piero", "Francesco Totti", "Gennaro Gattuso", "Fabio Grosso"] },
+  { year: 2010, winner: "Spain", host: "South Africa", runnerUp: "Netherlands", score: "1–0 (a.e.t.)", topScorer: "Thomas Müller (5)", captain: "Iker Casillas", manager: "Vicente del Bosque", players: ["Andrés Iniesta", "Xavi Hernández", "Iker Casillas", "David Villa", "Carles Puyol", "Sergio Ramos", "Gerard Piqué", "Sergio Busquets"] },
+  { year: 2014, winner: "Germany", host: "Brazil", runnerUp: "Argentina", score: "1–0 (a.e.t.)", topScorer: "James Rodríguez (6)", captain: "Philipp Lahm", manager: "Joachim Löw", players: ["Manuel Neuer", "Philipp Lahm", "Thomas Müller", "Toni Kroos", "Mario Götze", "Miroslav Klose", "Bastian Schweinsteiger", "Mats Hummels"] },
+  { year: 2018, winner: "France", host: "Russia", runnerUp: "Croatia", score: "4–2", topScorer: "Harry Kane (6)", captain: "Hugo Lloris", manager: "Didier Deschamps", players: ["Kylian Mbappé", "Antoine Griezmann", "N'Golo Kanté", "Paul Pogba", "Hugo Lloris", "Raphaël Varane", "Olivier Giroud", "Benjamin Pavard"] },
+  { year: 2022, winner: "Argentina", host: "Qatar", runnerUp: "France", score: "3–3 (4–2 pen)", topScorer: "Kylian Mbappé (8)", captain: "Lionel Messi", manager: "Lionel Scaloni", players: ["Lionel Messi", "Emiliano Martínez", "Julián Álvarez", "Ángel Di María", "Enzo Fernández", "Alexis Mac Allister", "Rodrigo De Paul", "Nicolás Otamendi"] },
+  { year: 2026, winner: "Spain", host: "Canada / Mexico / USA", runnerUp: "Argentina", score: "1–0 (a.e.t.)", topScorer: "Kylian Mbappé (10)", captain: "Rodri", manager: "Luis de la Fuente", players: ["Rodri", "Lamine Yamal", "Pau Cubarsí", "Unai Simón", "Nico Williams", "Dani Olmo", "Pedri"] }
 ];
 
 const normalizeCountry = (c) => (c === "West Germany" ? "Germany" : c);
@@ -109,13 +110,14 @@ function renderGrid() {
       String(t.year).includes(q) ||
       t.winner.toLowerCase().includes(q) ||
       t.host.toLowerCase().includes(q) ||
+      t.topScorer.toLowerCase().includes(q) ||
       t.captain.toLowerCase().includes(q) ||
       t.players.some((p) => p.toLowerCase().includes(q));
     return matchCountry && matchQuery;
   });
 
   if (!filtered.length) {
-    archiveGrid.innerHTML = `<div class="empty">No tournaments match your search. Try another year, country, or player name.</div>`;
+    archiveGrid.innerHTML = `<div class="empty">No tournaments match your search. Try another year, country, top scorer, or player name.</div>`;
     return;
   }
 
@@ -130,7 +132,10 @@ function renderGrid() {
       <div class="card-body">
         <div class="winner-name">${t.winner}</div>
         <div class="meta">Host: ${t.host} &bull; Runner-up: ${t.runnerUp}</div>
-        <span class="score">Final: ${t.score}</span>
+        <div class="card-badges">
+          <span class="score">Final: ${t.score}</span>
+          <span class="scorer-pill">Top Scorer: ${t.topScorer}</span>
+        </div>
         <div class="players-preview"><strong>Key Players:</strong> ${t.players.slice(0, 4).join(", ")}...</div>
       </div>
     </article>`
@@ -156,6 +161,7 @@ function openModal(year) {
   document.getElementById("modalStats").innerHTML = `
     <div class="stat-box"><div class="stat-label">Host Nation</div><div class="stat-val">${t.host}</div></div>
     <div class="stat-box"><div class="stat-label">Final Score</div><div class="stat-val">${t.score} vs ${t.runnerUp}</div></div>
+    <div class="stat-box"><div class="stat-label">Top Scorer</div><div class="stat-val">${t.topScorer}</div></div>
     <div class="stat-box"><div class="stat-label">Captain</div><div class="stat-val">${t.captain}</div></div>
     <div class="stat-box"><div class="stat-label">Manager</div><div class="stat-val">${t.manager}</div></div>
   `;
