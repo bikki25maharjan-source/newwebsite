@@ -2,17 +2,18 @@
    1. Variables & Reset
 ================================ */
 :root {
-  --bg: #050d0a;
-  --pitch-dark: #071912;
-  --pitch-stripe: rgba(16, 185, 129, 0.055);
-  --pitch-line: rgba(236, 253, 245, 0.14);
-  --surface: rgba(8, 22, 17, 0.84);
-  --border: rgba(110, 231, 183, 0.18);
+  --bg: #041d12;
+  --pitch-dark: #062b1b;
+  --pitch-stripe: rgba(16, 185, 129, 0.14);
+  --pitch-line: rgba(209, 250, 229, 0.22);
+  --surface: rgba(5, 36, 22, 0.86);
+  --border: rgba(110, 231, 183, 0.26);
   --gold: #f5b942;
-  --gold-soft: rgba(245, 185, 66, 0.16);
-  --accent: #34d399;
+  --gold-soft: rgba(245, 185, 66, 0.18);
+  --emerald-pill: rgba(16, 185, 129, 0.22);
+  --accent: #6ee7b7;
   --text: #f8fafc;
-  --muted: #94a3b8;
+  --muted: #bbf7d0;
   --radius: 16px;
 }
 
@@ -33,7 +34,7 @@ body {
 }
 
 /* ================================
-   2. Football Pitch Background
+   2. Green Football Pitch Background
 ================================ */
 .pitch-bg {
   position: fixed;
@@ -41,9 +42,9 @@ body {
   z-index: -2;
   pointer-events: none;
   background:
-    radial-gradient(ellipse at 50% 0%, rgba(52, 211, 153, 0.18), transparent 58%),
-    radial-gradient(circle at 14% 18%, rgba(245, 185, 66, 0.14), transparent 36%),
-    radial-gradient(circle at 86% 22%, rgba(56, 189, 248, 0.12), transparent 38%),
+    radial-gradient(ellipse at 50% 0%, rgba(52, 211, 153, 0.34), transparent 62%),
+    radial-gradient(circle at 14% 18%, rgba(16, 185, 129, 0.26), transparent 42%),
+    radial-gradient(circle at 86% 22%, rgba(245, 185, 66, 0.14), transparent 38%),
     repeating-linear-gradient(
       90deg,
       var(--pitch-dark) 0px,
@@ -55,7 +56,6 @@ body {
   transition: transform 0.25s ease-out;
 }
 
-/* Center circle, halfway line & penalty box markings */
 .pitch-lines {
   position: fixed;
   inset: 28px;
@@ -85,18 +85,17 @@ body {
   transform: translate(-50%, -50%);
   border-radius: 50%;
   border: 1.5px solid var(--pitch-line);
-  box-shadow: 0 0 0 4px rgba(5, 13, 10, 0.35) inset;
+  box-shadow: 0 0 0 4px rgba(4, 29, 18, 0.35) inset;
 }
 
-/* Stadium floodlight beams */
 .floodlights {
   position: fixed;
   inset: 0;
   z-index: -1;
   pointer-events: none;
   background:
-    conic-gradient(from 155deg at 8% 0%, transparent 0deg, rgba(254, 249, 195, 0.06) 18deg, transparent 38deg),
-    conic-gradient(from 185deg at 92% 0%, transparent 0deg, rgba(209, 250, 229, 0.06) 18deg, transparent 38deg);
+    conic-gradient(from 155deg at 8% 0%, transparent 0deg, rgba(209, 250, 229, 0.1) 18deg, transparent 38deg),
+    conic-gradient(from 185deg at 92% 0%, transparent 0deg, rgba(167, 243, 208, 0.1) 18deg, transparent 38deg);
 }
 
 .container {
@@ -120,8 +119,8 @@ body {
   place-items: center;
   border-radius: 50%;
   background: var(--gold-soft);
-  border: 1px solid rgba(245, 185, 66, 0.4);
-  box-shadow: 0 0 45px rgba(245, 185, 66, 0.24);
+  border: 1px solid rgba(245, 185, 66, 0.45);
+  box-shadow: 0 0 45px rgba(245, 185, 66, 0.25);
 }
 
 .hero h1 {
@@ -140,7 +139,7 @@ body {
 
 .hero p {
   color: var(--muted);
-  max-width: 640px;
+  max-width: 660px;
   margin: 0 auto 28px;
 }
 
@@ -179,13 +178,13 @@ body {
   font-size: 0.78rem;
   padding: 2px 7px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.12);
   color: var(--gold);
   font-weight: 700;
 }
 
 .search-box {
-  max-width: 480px;
+  max-width: 500px;
   margin: 0 auto 40px;
   position: relative;
 }
@@ -205,7 +204,7 @@ body {
 
 .search-box input:focus {
   border-color: var(--gold);
-  box-shadow: 0 0 0 3px rgba(245, 185, 66, 0.14);
+  box-shadow: 0 0 0 3px rgba(245, 185, 66, 0.16);
 }
 
 .search-box svg {
@@ -221,7 +220,7 @@ body {
 ================================ */
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 22px;
   padding-bottom: 64px;
 }
@@ -240,8 +239,8 @@ body {
 
 .card:hover {
   transform: translateY(-5px);
-  border-color: rgba(245, 185, 66, 0.6);
-  box-shadow: 0 20px 40px -18px rgba(16, 185, 129, 0.32);
+  border-color: rgba(245, 185, 66, 0.65);
+  box-shadow: 0 20px 40px -18px rgba(16, 185, 129, 0.42);
 }
 
 .card-banner {
@@ -254,12 +253,12 @@ body {
   background:
     repeating-linear-gradient(
       90deg,
-      rgba(6, 78, 59, 0.45) 0px,
-      rgba(6, 78, 59, 0.45) 26px,
-      rgba(4, 120, 87, 0.25) 26px,
-      rgba(4, 120, 87, 0.25) 52px
+      rgba(6, 95, 70, 0.62) 0px,
+      rgba(6, 95, 70, 0.62) 26px,
+      rgba(4, 120, 87, 0.36) 26px,
+      rgba(4, 120, 87, 0.36) 52px
     ),
-    linear-gradient(135deg, rgba(7, 25, 18, 0.92), rgba(15, 23, 42, 0.92));
+    linear-gradient(135deg, rgba(6, 46, 30, 0.95), rgba(4, 29, 18, 0.95));
   border-bottom: 1px solid var(--border);
   overflow: hidden;
 }
@@ -277,7 +276,7 @@ body {
   height: 36px;
   border-radius: 6px;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.28);
   box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
   z-index: 1;
   flex-shrink: 0;
@@ -308,25 +307,55 @@ body {
   color: var(--muted);
 }
 
+.card-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
 .score {
   display: inline-block;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--accent);
-  background: rgba(52, 211, 153, 0.12);
-  border: 1px solid rgba(52, 211, 153, 0.28);
+  background: var(--emerald-pill);
+  border: 1px solid rgba(110, 231, 183, 0.35);
   padding: 4px 10px;
   border-radius: 999px;
-  margin-top: 4px;
+  width: fit-content;
+}
+
+.scorer-pill {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--gold);
+  background: var(--gold-soft);
+  border: 1px solid rgba(245, 185, 66, 0.36);
+  padding: 4px 10px;
+  border-radius: 999px;
+  width: fit-content;
+}
+
+.best-player-pill {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #ecfdf5;
+  background: rgba(5, 150, 105, 0.34);
+  border: 1px solid rgba(167, 243, 208, 0.42);
+  padding: 4px 10px;
+  border-radius: 999px;
   width: fit-content;
 }
 
 .players-preview {
   font-size: 0.84rem;
-  color: #cbd5e1;
+  color: #dcfce7;
   margin-top: auto;
   padding-top: 10px;
-  border-top: 1px solid rgba(110, 231, 183, 0.14);
+  border-top: 1px solid rgba(110, 231, 183, 0.18);
 }
 
 /* ================================
@@ -335,7 +364,7 @@ body {
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(2, 6, 23, 0.84);
+  background: rgba(2, 20, 12, 0.84);
   backdrop-filter: blur(8px);
   display: none;
   align-items: center;
@@ -349,11 +378,11 @@ body {
 }
 
 .modal {
-  width: min(640px, 100%);
+  width: min(740px, 100%);
   max-height: 90vh;
   overflow-y: auto;
-  background: #081812;
-  border: 1px solid rgba(245, 185, 66, 0.38);
+  background: #062518;
+  border: 1px solid rgba(245, 185, 66, 0.42);
   border-radius: 20px;
   padding: 28px;
   position: relative;
@@ -368,7 +397,7 @@ body {
   height: 36px;
   border-radius: 50%;
   border: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(255, 255, 255, 0.08);
   color: var(--text);
   font-size: 1.2rem;
   cursor: pointer;
@@ -395,7 +424,7 @@ body {
 
 .modal-stats {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
   gap: 12px;
   margin-bottom: 22px;
 }
@@ -403,7 +432,7 @@ body {
 .stat-box {
   padding: 12px 14px;
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(16, 185, 129, 0.08);
   border: 1px solid var(--border);
 }
 
@@ -437,8 +466,8 @@ body {
   font-size: 0.86rem;
   padding: 6px 12px;
   border-radius: 999px;
-  background: rgba(52, 211, 153, 0.12);
-  border: 1px solid rgba(52, 211, 153, 0.28);
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid rgba(110, 231, 183, 0.32);
   color: #ecfdf5;
 }
 
